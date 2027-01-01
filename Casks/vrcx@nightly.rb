@@ -1,9 +1,9 @@
 cask "vrcx@nightly" do
   arch arm: "arm64", intel: "x64"
 
-  version "2026-11-29T22.11-57d0d79"
-  sha256 arm:   "9ce0930062baf00a7a4501b5eebe98f3b36ac85bfc635886e6ff9f1675662046",
-         intel: "3f366bac210027b0d5c63631c05b9648ac2996e4b4a4e38387e945028e9d1ef1"
+  version "2027-01-01T02.50-3b1999f"
+  sha256 arm:   "bf560b840aca73f3fc22b2860419dfeb10395c15de045d5ad0af9f59b26221cb",
+         intel: "f5ab0b4d61efd71ba7c62754e9849fbfb0ec919cedb18e217b1a7dd6a8e18d29"
 
   url "https://github.com/Natsumi-sama/VRCX/releases/download/#{version}/VRCX_#{version}_#{arch}.dmg"
   name "VRCX"
